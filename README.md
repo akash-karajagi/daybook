@@ -1,6 +1,15 @@
 # Daybook
 
-A simple to do list that runs in the browser. Add tasks, mark them complete, filter the list, or clear completed tasks. The app saves your list in the browser's local storage.
+A small to do list app that runs in your browser. Add tasks, mark them complete, filter the list, or clear completed tasks. Your tasks stay in the browser's local storage.
+
+**Live app:** [Open Daybook](https://akash-karajagi.github.io/daybook/)
+
+## Features
+
+- Add, complete, and delete tasks
+- Filter by all, to do, or done
+- Clear completed tasks
+- Save tasks in browser local storage
 
 ## Run locally
 
@@ -11,15 +20,4 @@ Open `index.html` in a browser. There is no install or build step.
 - `index.html` — page structure
 - `styles.css` — layout and visual styles
 - `app.js` — task behavior and local storage
-
-## Push to GitHub
-
-Create an empty repository on GitHub, then run these commands from this folder. Replace the example URL with your repository URL.
-
-```sh
-git init -b main
-git add .
-git commit -m "Add Daybook to do list"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
+- `.github/workflows/static.yml` — GitHub Pages deployment
